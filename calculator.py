@@ -13,8 +13,10 @@ def divide(a, b):
     else:
         return "Ошибка: деление на ноль"
 
-# Пример вызова
-print(add(10, 5))
-print(subtract(10, 5))
-print(multiply(10, 5))
-print(divide(10, 2))
+print("Простой калькулятор")
+a = float(input("Введите первое число: "))
+b = float(input("Введите второе число: "))
+print("Сумма:", add(a, b))
+print("Разность:", subtract(a, b))
+print("Произведение:", multiply(a, b))
+print("Частное:", divide(a, b))
