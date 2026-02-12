@@ -20,3 +20,4 @@ print("Сумма:", add(a, b))
 print("Разность:", subtract(a, b))
 print("Произведение:", multiply(a, b))
 print("Частное:", divide(a, b))
+#version 2
